@@ -1,4 +1,4 @@
-`
+```javascript
 {
     "HOST":{
         "url": "localhost",
@@ -58,4 +58,4 @@
         }       
     ]
 }
-`
+```
